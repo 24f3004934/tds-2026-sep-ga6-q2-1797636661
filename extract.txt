@@ -1,0 +1,5 @@
+Agent Instructions:
+1. Fetch chart data from the target endpoint using the provided student cookie / auth.
+2. Parse the line chart or bar chart series values for all 12 dates.
+3. Construct a JSON payload matching the requested format: {"assignment": "...", "values": {"D01": val1, ...}}.
+4. Commit report.json, README.md, and extract.txt to the repository and submit the permalink.
